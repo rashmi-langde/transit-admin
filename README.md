@@ -17,13 +17,11 @@ Technologies
 
 ## How to Run
 
-1. Install Node.js
-2. Install Angular CLI using npm
-3. Run the aqpllication using 'ng serve'.
-
-## Team Workflow
-
-Changes are managed using Git branches and pull requests.
+1. Clone the repository
+2. Open the project folder in VS code
+3. Run 'npm install'
+4. Run 'ng serve'.
+5. Open 'http://localhost:4200' in your browser.
 
 ## Author
 
