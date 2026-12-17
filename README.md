@@ -17,9 +17,9 @@ Technologies
 
 ## How to Run
 
-1. Clone the repository
-2. Open the project in your browser.
-3. Open the project folder in VS code
+1. Install Node.js
+2. Install Angular CLI using npm
+3. Run the aqpllication using 'ng serve'.
 
 ## Team Workflow
 
