@@ -1,6 +1,6 @@
 # Transit Admin Portal
 
-A project to learn and practice Git and GitHub
+Transit Admin Portal project built using Angular.
 
 Technologies
 - Git,
@@ -10,6 +10,6 @@ Technologies
 
 1. Clone the repository
 2. Open the project in your browser.
-
+3. Open the project folder in VS code
 ## Author
 Rashmi Langde
