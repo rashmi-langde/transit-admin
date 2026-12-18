@@ -1,0 +1,16 @@
+{
+  "vehicles": [
+    {
+      "id": 1,
+      "name": "Bus 101",
+      "type": "Bus",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Bus 102",
+      "type": "Bus",
+      "status": "Inactive"
+    }
+  ]
+}
