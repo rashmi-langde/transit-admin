@@ -95,6 +95,26 @@ src/
  └── vehicles/
 ```
 
+## Angular CLI Commands
+
+Generated Angular files using Angular CLI:
+
+- Created Header component using ng g c layout/header --skip-tests.
+- Created Theme service using ng g s core/theme.
+- Created Duration pipe using ng g p shared/pipes/duration.
+- Created Highlight directive using ng g d shared/directives/highlight.
+- Created Auth guard using ng g guard core/guards/auth with CanActivate.
+- Created Vehicle interface using ng g interface models/vehicle.
+- Practiced --dry-run to preview file generation.
+- Verified Angular versions using ng version.
+- Successfully built the application using ng build.
+
+### Build Output
+
+Build output location:
+
+dist/transit-admin-app
+
 ## Author
 
 Rashmi Langde.
