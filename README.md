@@ -82,6 +82,19 @@ The "package.json" file is an important configuration file in a Node.js and Angu
 
 Therefore, package-lock.json is committed to Git, but node_modules is added to .gitignore.
 
+## Angular Folder Structure
+
+```
+src/
+└── app/
+├── core/
+├── shared/
+├── layout/
+├── models/
+└── features/
+ └── vehicles/
+```
+
 ## Author
 
 Rashmi Langde.
