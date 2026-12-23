@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul",
+    "status": "active",
+    "email": "rahul@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Priya",
+    "status": "inactive"
+  },
+  {
+    "id": 3,
+    "name": "Amit",
+    "status": "active",
+    "email": "amit@gmail.com"
+  },
+  {
+    "id": 4,
+    "name": "Sneha",
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "name": "Neha",
+    "status": "inactive",
+    "email": "neha@gmail.com"
+  }
+]

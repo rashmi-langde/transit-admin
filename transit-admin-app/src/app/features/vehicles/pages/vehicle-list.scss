@@ -1,0 +1,35 @@
+:host {
+  display: block;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+p {
+  color: #555;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f1f5f9;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.inactive {
+  color: red;
+  font-weight: bold;
+}

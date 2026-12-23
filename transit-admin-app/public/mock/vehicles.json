@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "name": "Bus 01",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Bus 02",
+    "status": "inactive"
+  },
+  {
+    "id": 3,
+    "name": "Car 01",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "Car 02",
+    "status": "maintenance"
+  },
+  {
+    "id": 5,
+    "name": "Truck 01",
+    "status": "active"
+  },
+  {
+    "id": 6,
+    "name": "Truck 02",
+    "status": "inactive"
+  },
+  {
+    "id": 7,
+    "name": "Van 01",
+    "status": "active"
+  },
+  {
+    "id": 8,
+    "name": "Van 02",
+    "status": "maintenance"
+  },
+  {
+    "id": 9,
+    "name": "Taxi 01",
+    "status": "active"
+  },
+  {
+    "id": 10,
+    "name": "Taxi 02",
+    "status": "inactive"
+  },
+  {
+    "id": 11,
+    "name": "Bike 01",
+    "status": "active"
+  },
+  {
+    "id": 12,
+    "name": "Bike 02",
+    "status": "inactive"
+  },
+  {
+    "id": 13,
+    "name": "Ambulance 01",
+    "status": "active"
+  },
+  {
+    "id": 14,
+    "name": "Fire Truck 01",
+    "status": "active"
+  },
+  {
+    "id": 15,
+    "name": "Police Vehicle 01",
+    "status": "maintenance"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Route 01",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Route 02",
+    "status": "inactive"
+  },
+  {
+    "id": 3,
+    "name": "Route 03",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "Route 04",
+    "status": "inactive"
+  },
+  {
+    "id": 5,
+    "name": "Route 05",
+    "status": "active"
+  }
+]
