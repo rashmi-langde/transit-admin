@@ -115,6 +115,25 @@ Build output location:
 
 dist/transit-admin-app
 
+## Lighthouse Report
+
+Tested the Transit Admin Portal in Mobile view using Microsoft Edge Lighthouse.
+
+| Category       | Score |
+| -------------- | ----: |
+| Performance    |    78 |
+| Accessibility  |    95 |
+| Best Practices |   100 |
+| SEO            |    90 |
+
+## Performance Metrics
+
+- First Contentful Paint: 0.8 s
+- Largest Contentful Paint: 0.8 s
+- Total Blocking Time: 1050 ms
+- Cumulative Layout Shift: 0
+- Speed Index: 1.4 s
+
 ## Author
 
 Rashmi Langde.
