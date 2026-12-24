@@ -1,0 +1,50 @@
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 10px;
+  left: 10px;
+  outline: 3px solid orange;
+  outline-offset: 3px;
+}
+
+header {
+  background: #1e3a8a;
+  color: white;
+  padding: 20px;
+}
+
+nav {
+  background: #e2e8f0;
+  padding: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+nav a:focus,
+.skip-link:focus {
+  outline: 3px solid orange;
+}
+
+main {
+  padding: 20px;
+}
+
+footer {
+  background: #1e3a8a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}

@@ -1,8 +1,8 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { VehicleListComponent } from './features/vehicles/pages/vehicle-list';
+
 @Component({
-  imports: [RouterOutlet, VehicleListComponent],
+  imports: [RouterOutlet],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
