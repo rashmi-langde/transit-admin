@@ -12,8 +12,12 @@
 
 .sidebar nav {
   display: flex;
-  flex-direction: column;
-  gap: 18px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+
 }
 
 .sidebar a {
@@ -27,4 +31,27 @@
 .sidebar a:focus {
   background: #334155;
   outline: 2px solid white;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: auto;
+    min-height: auto;
+    padding: 12px;
+  }
+
+  .sidebar h2 {
+    margin-bottom: 12px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .sidebar a {
+  font-size: 13px;
+  padding: 8px;
+}
 }

@@ -22,9 +22,10 @@ header {
 }
 
 nav {
-  background: #e2e8f0;
+  background: #f2f6f0;
   padding: 15px;
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
 }
 
@@ -47,4 +48,19 @@ footer {
   color: white;
   padding: 15px;
   text-align: center;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav a {
+    padding: 8px;
+  }
+
+  main {
+    padding: 12px;
+  }
 }
