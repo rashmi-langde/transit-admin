@@ -1,6 +1,6 @@
 .app-header {
-  background: #1e3a8a;
-  color: white;
+  background: var(--header-background,var(--primary-color));
+  color: var(--white);
   padding: 16px 24px;
 
   &__title {

@@ -1,4 +1,11 @@
 // Admin Layout
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  margin: 0;
+}
+
 .admin-layout {
   display: grid;
   grid-template-columns: 240px 1fr;
@@ -43,5 +50,8 @@ app-sidebar {
     grid-column: 1;
     grid-row: 3;
     padding: 16px;
+
+
+
   }
 }
