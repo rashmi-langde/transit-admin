@@ -1,0 +1,13 @@
+// Flexbox center
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Responsive breakpoint
+@mixin mobile {
+  @media (max-width: 600px) {
+    @content;
+  }
+}
