@@ -1,3 +1,4 @@
+
 // Admin Layout
 
 body {
@@ -23,7 +24,7 @@ app-sidebar {
   grid-row: 2;
 }
 
-.main-content {
+.admin-layout__main {
   grid-column: 2;
   grid-row: 2;
   padding: 24px;
@@ -42,16 +43,12 @@ app-sidebar {
   }
 
   app-sidebar {
-    grid-column: 1;
-    grid-row: 2;
+    display: none;
   }
 
-  .main-content {
+  .admin-layout__main {
     grid-column: 1;
     grid-row: 3;
     padding: 16px;
-
-
-
   }
 }

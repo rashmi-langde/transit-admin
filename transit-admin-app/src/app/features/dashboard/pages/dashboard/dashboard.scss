@@ -13,7 +13,8 @@
   }
 
   &__card {
-    flex: 1 1 200px;
+    flex: 1 1 140px;
+    min-width: 0;
     padding: 24px;
     background: var(--card-background);
     border-radius: var(--border-radius);
@@ -32,8 +33,8 @@
   }
 }
 
-@media (max-width: 600px) {
-  .dashboard__card {
-    flex: 1 1 100%;
+@media (max-width: 768px) {
+  .dashboard__cards {
+    flex-direction: column;
   }
 }

@@ -5,9 +5,23 @@
   align-items: center;
 }
 
-// Responsive breakpoint
+// Mobile breakpoint
 @mixin mobile {
   @media (max-width: 600px) {
+    @content;
+  }
+}
+
+// Tablet breakpoint
+@mixin tablet {
+  @media (min-width: 601px) and (max-width: 1024px) {
+    @content;
+  }
+}
+
+// Desktop breakpoint
+@mixin desktop {
+  @media (min-width: 1025px) {
     @content;
   }
 }

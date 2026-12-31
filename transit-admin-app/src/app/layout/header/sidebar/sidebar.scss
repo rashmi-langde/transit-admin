@@ -33,6 +33,10 @@
 }
 
 @media (max-width: 768px) {
+  
+  :host {
+     display: none;
+  }
   .sidebar {
     width: auto;
     min-height: auto;
